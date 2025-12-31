@@ -124,9 +124,9 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  %(prog)s pppoe0 UNIFIQUE
-  %(prog)s pppoe0 UNIFIQUE -p 64
-  %(prog)s pppoe1 CLARO -p 56
+  %(prog)s pppoe0 MY_RULE
+  %(prog)s pppoe0 MY_RULE -p 64
+  %(prog)s pppoe1 OTHER_RULE -p 56
         """
     )
     parser.add_argument("interface", help="PPPoE interface name (e.g., pppoe0, pppoe1)")
